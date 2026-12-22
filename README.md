@@ -2,7 +2,7 @@
 
 **Computer Engineering student · Aspiring game developer · Gamer 🎮**
 
-I build games with Unreal Engine 5 and desktop apps that solve my own problems.
+I build games with Unreal Engine 5 and Unity, and desktop apps that solve real problems, including billiards hall software that is already used by a business.
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/yunus-emre-bayraktar-361207324/)
 [![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:byunusemre28@gmail.com)
